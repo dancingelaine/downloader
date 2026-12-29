@@ -29,7 +29,7 @@ with dpg.window(label="samplifier", width=400, height=200):
 
     def on_button_click():
         url_value = dpg.get_value(url)
-        output_path = f"/Users/finley/Documents/AGH/samplifier/{dpg.get_value(filename)}.wav"
+        output_path = f"/PUT YOUR PATH HERE/{dpg.get_value(filename)}.wav"
         tempo = download_video(url_value, output_path)
         tempo = int(tempo[0])
         file_path = Path(output_path)
